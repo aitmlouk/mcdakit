@@ -23,7 +23,7 @@ keywords:
 # implying a citation that does not yet exist.
 preferred-citation:
   type: article
-  title: "mcdakit: a Python package for multi-criteria decision analysis with stability guarantees"
+  title: "mcdakit: a Python package for multi-criteria decision analysis with rank-stability diagnostics"
   authors:
     - family-names: Ait-Mlouk
       given-names: Addi
